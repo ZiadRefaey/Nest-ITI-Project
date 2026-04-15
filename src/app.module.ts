@@ -7,6 +7,8 @@ import { UsersModule } from './modules/users/users.module';
 import { CategoriesModule } from './modules/categories/categories.module';
 import { ProductsModule } from './modules/products/products.module';
 import { OrdersModule } from './modules/orders/orders.module';
+import { CouponsModule } from './modules/coupons/coupons.module';
+import { ReviewsModule } from './modules/reviews/reviews.module';
 import { RequestLoggerMiddleware } from './common/middleware/request-logger.middleware';
 
 @Module({
@@ -35,6 +37,8 @@ import { RequestLoggerMiddleware } from './common/middleware/request-logger.midd
     CategoriesModule,
     ProductsModule,
     OrdersModule,
+    CouponsModule,
+    ReviewsModule,
   ],
 })
 export class AppModule implements NestModule {
